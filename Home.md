@@ -64,7 +64,7 @@ The database parameter can be fill in in the *external settings*: project_root/e
 ### Authentication system
 According to the Django framework, you can create an application (module) to own your code. 
 ```shell
-. venv/bin/activate`                       # Set the virtual environment 
+. venv/bin/activate                        # Set the virtual environment 
 python manage.py startapp authentication   # Or any name you want
 ```
 
