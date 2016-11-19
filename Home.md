@@ -1,4 +1,4 @@
-**eHoshin** is a one page web application aiming to help companies to improve/start their own hoshin process. eHoshin helps you by allowing your employees to participate to that process in an easy manner and to have a clear overall vision (this last part is still in development).
+**eHoshin** is a one page web application aiming to help companies to improve/start their own hoshin kanri process. eHoshin helps you by allowing your employees to participate to that process in an easy manner and to have a clear overall vision (this last part is still in development).
 
 Jump to: [Browser / Platform Support](#browser--platform-support) - [Installing](#installing) - [Using](#using) - [Modifying](#modifying)
 
